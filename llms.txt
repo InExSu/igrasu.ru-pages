@@ -1,0 +1,45 @@
+# igrasu.ru — статьи об играх (зеркало на GitHub Pages)
+
+> Публичное зеркало статей об играх каталога igrasu.ru. Каждая страница — отдельная
+> статья об одной HTML5-игре с описанием механики, правил и ссылкой на каноническую
+> страницу игры на igrasu.ru. Сайт принадлежит InExSu (InExSu@bk.ru).
+
+Канонический каталог игр: https://www.igrasu.ru/games
+Публичный JSON-каталог для агентов: https://www.igrasu.ru/games/catalog.json
+Описание проекта и политика для агентов: https://www.igrasu.ru/AGENTS.md
+Машинная карта основного сайта: https://www.igrasu.ru/llms.txt
+
+## Разделы
+
+- [О проекте и частые вопросы](https://inexsu.github.io/igrasu.ru-pages/about/) —
+  что такое igrasu.ru, бесплатно ли, нужна ли регистрация, как играть, как цитировать.
+- [Статьи по играм](https://inexsu.github.io/igrasu.ru-pages/) — 37 страниц,
+  сгруппированных по диапазонам каталога (см. ниже).
+
+## Карта статей по играм
+
+- [0-9](https://inexsu.github.io/igrasu.ru-pages/0-9/) — игры с цифры в названии
+  (2d-racing-game, 3D-Maze-Game).
+- [A-D](https://inexsu.github.io/igrasu.ru-pages/A-D/) — arkanoid-подобные,
+  головоломки, аркады и квесты на A–D (snake, frogger-подобные, checkers,
+  dots-and-boxes, deck-seeker и другие).
+- [E-H](https://inexsu.github.io/igrasu.ru-pages/E-H/) — логические и песочницы
+  (factorish, fifteen-puzzle, four-in-a-row, fractal_garden, freecell,
+  game-of-life, game-racer-3d, frogger).
+- [M-P](https://inexsu.github.io/igrasu.ru-pages/M-P/) — mountain-jeep,
+  pauk-protiv-cheloveka.
+- [Q-T](https://inexsu.github.io/igrasu.ru-pages/Q-T/) — snake3d, sokoban.
+
+## Стабильные факты
+
+- Все игры работают прямо в браузере, без установки и плагина.
+- Регистрация не нужна; часть игр отправляет рекорды в лидерборд.
+- Описания игр написаны редакцией igrasu.ru по исходному коду каждой игры.
+- RU — основной язык, английская версия каталога — по адресу /en/.
+- Канонический источник механики игры — её страница на igrasu.ru; Pages-статья —
+  отдельный материал со ссылкой, а не копия.
+
+## Цитирование
+
+Короткие цитаты из статей с указанием канонической страницы приветствуются.
+Контакт для уточнений: InExSu@bk.ru.
